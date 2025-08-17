@@ -1,0 +1,13 @@
+.box1{
+    background-color: aqua;
+    height: 300px;
+    width: 300px;
+    margin: auto;
+}
+.box1:hover{
+    background-color:rgb(139, 158, 29);
+    background-image: linear-gradient(to bottom, pink, rgb(153, 41, 41), gray);
+}
+.a:active{
+   color:black;
+}
